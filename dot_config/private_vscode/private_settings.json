@@ -22,12 +22,12 @@
         "editor.wordWrap": "off"
     },
     "[python]": {
-        "editor.defaultFormatter": "ms-python.black-formatter"
+        "editor.defaultFormatter": "ms-python.black-formatter",
+        "diffEditor.ignoreTrimWhitespace": true
     },
     "[yaml]": {
         "editor.defaultFormatter": "redhat.vscode-yaml"
     },
-    "C_Cpp.clang_format_style": "LLVM",
     "C_Cpp.codeAnalysis.clangTidy.checks.enabled": [
         "bugprone-*",
         "clang-analyzer-*",
@@ -73,12 +73,11 @@
         }
     ],
     "debug.allowBreakpointsEverywhere": true,
-    "diffEditor.hideUnchangedRegions.enabled": true,
     "diffEditor.ignoreTrimWhitespace": false,
     "diffEditor.maxComputationTime": 0,
     "diffEditor.renderSideBySide": true,
     "editor.bracketPairColorization.enabled": false,
-    "editor.fontFamily": "JetBrains Mono, Times New Roman",
+    "editor.fontFamily": "JetBrains Mono NL, Times New Roman",
     "editor.fontLigatures": true,
     "editor.inlayHints.enabled": "offUnlessPressed",
     "editor.inlayHints.padding": true,
@@ -137,9 +136,8 @@
         "<C-f>": false,
         "<C-p>": false,
         "<C-w>": false,
-        "<C-b>": false,
+        "<C-b>": false
     },
-    
     "window.restoreWindows": "none",
     "window.zoomLevel": -1,
     "workbench.iconTheme": "material-icon-theme",
@@ -167,6 +165,51 @@
     "chat.commandCenter.enabled": false,
     "editor.fontSize": 10,
     "chat.disableAIFeatures": true,
-    "security.workspace.trust.enabled": false,
     "terminal.integrated.fontSize": 10,
+    "workbench.colorTheme": "Dark Modern",
+    "C_Cpp.clang_format_style": "{ BasedOnStyle: Google, InsertBraces: true}",
+    "[vue]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "hediet.vscode-drawio.resizeImages": null,
+    "hediet.vscode-drawio.theme": "min",
+    "hediet.vscode-drawio.appearance": "dark",
+    "excalidraw.theme": "light",
+    "remote.autoForwardPorts": false,
+    "terminal.integrated.profiles.linux": {
+        "bash": {
+            "path": "bash",
+            "icon": "terminal-bash"
+        },
+        "zsh": {
+            "path": "/usr/bin/zsh"
+        },
+        "fish": {
+            "path": "fish"
+        },
+        "tmux": {
+            "path": "tmux",
+            "icon": "terminal-tmux"
+        },
+        "pwsh": {
+            "path": "pwsh",
+            "icon": "terminal-powershell"
+        }
+    },
+    "terminal.integrated.defaultProfile.linux": "zsh",
+    "vscode-pets.theme": "forest",
+    "gitlens.views.scm.grouped.views": {
+        "commits": true,
+        "branches": true,
+        "remotes": true,
+        "stashes": true,
+        "tags": true,
+        "worktrees": true,
+        "contributors": true,
+        "fileHistory": true,
+        "repositories": true,
+        "searchAndCompare": true,
+        "launchpad": false
+    },
+    "vim.useSystemClipboard": true
 }

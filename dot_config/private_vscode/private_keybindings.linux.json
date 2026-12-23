@@ -36,6 +36,7 @@
     },
     {
         "key": "ctrl+space",
+        "command": "-workbench.action.terminal.triggerSuggest"
     },
     {
         "key": "ctrl+j",
@@ -46,5 +47,13 @@
         "key": "ctrl+k",
         "command": "workbench.action.quickOpenSelectPrevious",
         "when": "inQuickOpen"
+    },
+    {
+        "key": "ctrl+b",
+        "command": "-markdown.extension.editing.toggleBold",
+    },
+    {
+        "key": "ctrl+shift+v",
+        "command": "-markdown.extension.togglePreview"
     }
 ]
